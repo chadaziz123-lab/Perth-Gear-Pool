@@ -1,5 +1,3 @@
-export default function Home() {
-  return (
-    <h1>perth gear pool</h1>
-  );
-}
+export default function Home()
+  return
+    (h1) perth gear pool ) / h1
